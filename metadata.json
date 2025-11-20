@@ -1,0 +1,5 @@
+{
+  "name": "PushNotify Pro",
+  "description": "A React-based Push Notification management system with PWA capabilities and Gemini AI content generation.",
+  "requestFramePermissions": []
+}
