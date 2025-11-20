@@ -7,7 +7,25 @@
     <title>PushNotify Pro</title>
     <link rel="manifest" href="/manifest.json" />
     <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Babel for in-browser JSX/TSX transformation -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
     <script>
+      // Polyfill process.env for the browser
+      window.process = {
+        env: {
+          API_KEY: "AIzaSyAAUDIapYFliJQaqMxrAWkJk4U3tWQghgM",
+          NEXT_PUBLIC_FIREBASE_API_KEY: "AIzaSyAjh5oaoWhUQh83EJ_lrVSx3S-ctuzPMd4",
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: "chandlai-media.firebaseapp.com",
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: "chandlai-media",
+          NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: "chandlai-media.firebasestorage.app",
+          NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: "418845095666",
+          NEXT_PUBLIC_FIREBASE_APP_ID: "1:418845095666:web:787fa0ad9d5d96b1c1426b",
+          NEXT_PUBLIC_FIREBASE_VAPID_KEY: "BBfcFTn8qnq4hfnmon0lj1wfDbuotDKa5Sj0xfr7djZLmoafCiaDX_q15gcHOPFh10-a1V-1d4OtEfjwjq0QdsU"
+        }
+      };
+
       tailwind.config = {
         theme: {
           extend: {
@@ -39,6 +57,7 @@
   "imports": {
     "react": "https://aistudiocdn.com/react@^19.2.0",
     "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@^19.2.0/",
     "react/": "https://aistudiocdn.com/react@^19.2.0/",
     "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
   }
@@ -47,7 +66,7 @@
 </head>
   <body class="bg-background text-white antialiased min-h-screen overflow-x-hidden">
     <div id="root" class="h-full"></div>
-    <!-- Connect the React App entry point -->
-    <script type="module" src="/index.tsx"></script>
+    <!-- Connect the React App entry point with Babel -->
+    <script type="text/babel" data-type="module" data-presets="typescript,react" src="/index.tsx"></script>
   </body>
 </html>

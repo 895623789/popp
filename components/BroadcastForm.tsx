@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { sendNotification, checkPermission, requestPermission } from '../services/notificationService';
-import { generateNotificationContent } from '../services/geminiService';
+import { sendNotification, checkPermission, requestPermission } from '../services/notificationService.ts';
+import { generateNotificationContent } from '../services/geminiService.ts';
 
 const BroadcastForm: React.FC = () => {
   const [title, setTitle] = useState('');

@@ -1,5 +1,5 @@
 import { GoogleGenAI, Type } from "@google/genai";
-import { GeneratedContent } from "../types";
+import { GeneratedContent } from "../types.ts";
 
 export const generateNotificationContent = async (topic: string): Promise<GeneratedContent | null> => {
   if (!process.env.API_KEY) {

@@ -1,4 +1,4 @@
-import { NotificationPayload } from '../types';
+import { NotificationPayload } from '../types.ts';
 
 export const checkPermission = (): NotificationPermission => {
   if (!('Notification' in window)) {

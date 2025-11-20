@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { ViewState } from './types';
-import WelcomeTrigger from './components/WelcomeTrigger';
-import BroadcastForm from './components/BroadcastForm';
-import PermissionModal from './components/PermissionModal';
-import { requestPermission } from './services/notificationService';
+import { ViewState } from './types.ts';
+import WelcomeTrigger from './components/WelcomeTrigger.tsx';
+import BroadcastForm from './components/BroadcastForm.tsx';
+import PermissionModal from './components/PermissionModal.tsx';
+import { requestPermission } from './services/notificationService.ts';
 
 const App: React.FC = () => {
   const [currentView, setCurrentView] = useState<ViewState>(ViewState.HOME);

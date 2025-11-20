@@ -1,5 +1,5 @@
 import React from 'react';
-import { sendNotification, checkPermission, requestPermission } from '../services/notificationService';
+import { sendNotification, checkPermission, requestPermission } from '../services/notificationService.ts';
 
 const WelcomeTrigger: React.FC = () => {
   const handleWelcome = async () => {
